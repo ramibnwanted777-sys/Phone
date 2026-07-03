@@ -1,0 +1,6 @@
+{
+  "name": "لوكو فون - Loukou Phone",
+  "description": "المحل والورشة المعتمدة بالجزائر لبيع الهواتف الذكية الأصلية واكسسواراتها مع خدمات صيانة الهواتف الفورية والتوصيل لـ 58 ولاية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

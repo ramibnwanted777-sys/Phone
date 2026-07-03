@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Background Gradient -->
+    <radialGradient id="bgGrad" cx="50%" cy="50%" r="50%" fx="50%" fy="50%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </radialGradient>
+
+    <!-- Glowing Ring Gradient -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#ef4444" />
+    </linearGradient>
+
+    <!-- Metallic/Sleek Phone Gradient -->
+    <linearGradient id="phoneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#cbd5e1" />
+    </linearGradient>
+
+    <!-- Tool/Wrench Gradient -->
+    <linearGradient id="toolGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb923c" />
+      <stop offset="100%" stop-color="#ea580c" />
+    </linearGradient>
+
+    <!-- Shadow Filter -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="12" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Base Circular Plate -->
+  <circle cx="256" cy="256" r="240" fill="url(#bgGrad)" stroke="url(#ringGrad)" stroke-width="12" filter="url(#glow)" />
+
+  <!-- Outer Dotted Tech Ring -->
+  <circle cx="256" cy="256" r="215" fill="none" stroke="#334155" stroke-dasharray="10 15" stroke-width="3" />
+
+  <!-- Sparkles/Stars of quality -->
+  <path d="M 370 140 L 375 155 L 390 160 L 375 165 L 370 180 L 365 165 L 350 160 L 365 155 Z" fill="#f59e0b" />
+  <path d="M 130 360 L 133 370 L 143 373 L 133 376 L 130 386 L 127 376 L 117 373 L 127 370 Z" fill="#fb923c" opacity="0.8" />
+
+  <!-- Center Icon Group: Smartphone + Maintenance Wrench -->
+  <g transform="translate(128, 128)">
+    <!-- Smartphone Chassis -->
+    <rect x="56" y="20" width="144" height="236" rx="24" fill="#0f172a" stroke="url(#phoneGrad)" stroke-width="10" filter="url(#glow)" />
+    
+    <!-- Phone Screen Inner Details -->
+    <rect x="68" y="32" width="120" height="212" rx="14" fill="#1e293b" opacity="0.9" />
+    
+    <!-- Phone Camera Notch -->
+    <rect x="113" y="24" width="30" height="8" rx="4" fill="#cbd5e1" />
+    
+    <!-- Charging/Connection indicator glow -->
+    <circle cx="128" cy="225" r="5" fill="#10b981" />
+
+    <!-- Stylized Modern Wrench crossing the Phone -->
+    <!-- Wrench handle, head and jaws -->
+    <g transform="rotate(-30 128 128)">
+      <!-- Drop Shadow for the wrench to separate it from phone -->
+      <path d="M 70 120 L 186 120 L 186 136 L 70 136 Z" fill="#020617" opacity="0.5" filter="blur(4px)" />
+      <circle cx="64" cy="128" r="28" fill="#020617" opacity="0.5" filter="blur(4px)" />
+      <circle cx="192" cy="128" r="24" fill="#020617" opacity="0.5" filter="blur(4px)" />
+
+      <!-- Real Wrench Geometry -->
+      <!-- Wrench Shaft -->
+      <path d="M 70 118 L 186 118 L 186 138 L 70 138 Z" fill="url(#toolGrad)" />
+      <!-- Left Wrench Head (Open End) -->
+      <circle cx="64" cy="128" r="26" fill="url(#toolGrad)" />
+      <!-- Cutout for jaw -->
+      <polygon points="34,128 54,113 74,113 58,128 74,143 54,143" fill="#1e293b" />
+      
+      <!-- Right Wrench Head (Ring/Box End) -->
+      <circle cx="192" cy="128" r="22" fill="url(#toolGrad)" />
+      <circle cx="192" cy="128" r="12" fill="#1e293b" />
+      <!-- Inner teeth structure for box wrench -->
+      <path d="M 192 112 L 192 144 M 176 128 L 208 128 M 181 117 L 203 139 M 181 139 L 203 117" stroke="#0f172a" stroke-width="2.5" opacity="0.4" />
+    </g>
+  </g>
+
+  <!-- Text "LOUKOU" curved below inside the ring (Optional visual flair) -->
+  <path id="textPath" d="M 100 400 A 180 180 0 0 0 412 400" fill="none" />
+  <text font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="28" fill="#f8fafc" letter-spacing="4">
+    <textPath href="#textPath" startOffset="50%" text-anchor="middle">
+      LOUKOU PHONE
+    </textPath>
+  </text>
+</svg>
